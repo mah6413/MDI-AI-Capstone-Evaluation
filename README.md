@@ -1,4 +1,4 @@
-### MDI AI Capstone: Evaluating Source-Grounded Question Answering in a Generative AI Nonprofit Document Assistant
+### MDI AI Capstone: Evaluating Source-Grounded Question Answering in a Generative AI Nonprofit Document Assistant using AI Observability Tools 
 
 University of Rochester | Simon Business School
 
